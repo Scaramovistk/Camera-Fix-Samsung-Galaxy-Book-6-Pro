@@ -1,0 +1,7 @@
+26bd97b5a5c75ec401a2e7de9dfcb9488eb929312dc7c534ceb33b7a559d738d  ./cam
+e216f05a4077c2750c14b123fd9ea2bc5a0c85c16f2c0ac49d394d6144e6c46a  ./libexec/soft_ipa_proxy
+fee6c64dc40138946c7a21788c7ccf9de2a0fecea4f09bc50eba2d08fcb9ab8a  ./libexec/v4l2-compat.so
+b2f906de8b6d5df9cb14ac81a24ff4375074f2e61e16ee94a8f933c933c27ea7  ./lib/libcamera-base.so.0.7.0
+984362d47029aea79fca7174e246f6d00e0553fad59358662eb76a442794e1ba  ./lib/libcamera/ipa/ipa_soft_simple.so
+f4c6ac685ae5f4a12d812e74256ffbd37eb8a79ce143b7978edf75fc43ab08a8  ./lib/libcamera/ipa/ipa_soft_simple.so.sign
+1980399d60785428e1c0baface7adeb7b878d45cd9c8e18c3a6a49baf8fb63e3  ./lib/libcamera.so.0.7.0
